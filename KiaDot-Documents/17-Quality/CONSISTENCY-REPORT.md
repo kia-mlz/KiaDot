@@ -8,6 +8,7 @@
 | MONETIZATION-STRATEGY و PRICING-STRATEGY | قیمت‌ها و جریان درآمد | سازگار: ۴۰۰٬۰۰۰ و ۱٬۶۰۰٬۰۰۰ تومان |
 | DEPARTMENT-ROADMAP و BUSINESS-VISION | ترتیب فعال‌سازی | سازگار: آکادمی → متریال و ایونت → ورک → کامیونیتی → لب |
 | BRAND-MESSAGING و BRAND-STATUS-SYSTEM | وضعیت دپارتمان‌ها | سازگار |
+| برند بوک ۱٫۰ و اسناد برند و محتوا | نام‌گذاری، رنگ، فونت، وضعیت، لحن و جمله‌های ممنوع | سازگار پس از به‌روزرسانی ۲۹ دسامبر ۲۰۲۶ |
 | CONTENT-CALENDAR-30-DAYS و FIRST-30-DAYS | زمان‌بندی پرتاب | سازگار |
 | SOLO-FOUNDER-STRATEGY و DAILY-WORKFLOW | ظرفیت بنیان‌گذار | سازگار: حدود ۲۵ ساعت در هفته |
 | KPI-FRAMEWORK و BUSINESS-STRATEGY | شاخص‌ها | سازگار |
